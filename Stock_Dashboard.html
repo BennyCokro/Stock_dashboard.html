@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Stock TradingView Dashboard</title>
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;width:100%;margin:0}
+body{background:#0b1118;color:#e8edf2;font-family:Arial,sans-serif;overflow:hidden}
+header{height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;background:#121c27;border-bottom:1px solid #344454;font-size:14px}
+header strong{letter-spacing:.2px}
+header .links{display:flex;gap:14px}
+a{color:#9ecbff;text-decoration:none}
+main{height:calc(100% - 42px);padding:5px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:5px}
+.panel{min-width:0;min-height:0;display:flex;flex-direction:column;border:1px solid #344454;border-radius:4px;overflow:hidden;background:#131d28}
+.panel-head{height:27px;flex:0 0 27px;display:flex;align-items:center;justify-content:space-between;padding:0 9px;background:#1b2a38;font-size:13px}
+.panel-head a{font-size:11px}
+.chart{flex:1;min-height:0;position:relative}
+.tradingview-widget-container{height:100%;width:100%}
+.tradingview-widget-copyright{height:28px;display:flex;align-items:center;justify-content:center;gap:4px;font-size:10px;color:#8b98a5}
+.tradingview-widget-copyright a{color:#8b98a5}
+@media(max-width:700px){body{overflow:auto}main{height:auto;min-height:calc(100% - 42px);grid-template-columns:1fr;grid-template-rows:repeat(4,65vh)}}
+</style>
+</head>
+<body>
+<header>
+  <strong>FOUR-STOCK DASHBOARD · TradingView charts</strong>
+  <span class="links">
+    <a href="#" onclick="location.reload();return false">Refresh all</a>
+    <a href="https://finance.yahoo.com/quote/IREN/" target="_blank" rel="noopener">Yahoo Finance</a>
+  </span>
+</header>
+<main>
+
+    <section class="panel">
+      <div class="panel-head">
+        <strong>IREN</strong>
+        <a href="https://www.tradingview.com/symbols/NASDAQ-IREN/" target="_blank" rel="noopener">Open full chart ↗</a>
+      </div>
+      <div class="chart">
+        <div class="tradingview-widget-container" style="height:100%;width:100%">
+          <div class="tradingview-widget-container__widget" style="height:calc(100% - 28px);width:100%"></div>
+          <div class="tradingview-widget-copyright">
+            <a href="https://www.tradingview.com/symbols/NASDAQ-IREN/" target="_blank" rel="noopener">
+              <span>IREN chart</span>
+            </a> · TradingView
+          </div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {
+            "autosize": true,
+            "symbol": "NASDAQ:IREN",
+            "interval": "5",
+            "timezone": "America/New_York",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "allow_symbol_change": true,
+            "calendar": false,
+            "details": false,
+            "hotlist": false,
+            "hide_side_toolbar": true,
+            "hide_top_toolbar": false,
+            "hide_legend": false,
+            "hide_volume": false,
+            "save_image": false,
+            "withdateranges": true,
+            "support_host": "https://www.tradingview.com"
+          }
+          </script>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <strong>CRWV</strong>
+        <a href="https://www.tradingview.com/symbols/NASDAQ-CRWV/" target="_blank" rel="noopener">Open full chart ↗</a>
+      </div>
+      <div class="chart">
+        <div class="tradingview-widget-container" style="height:100%;width:100%">
+          <div class="tradingview-widget-container__widget" style="height:calc(100% - 28px);width:100%"></div>
+          <div class="tradingview-widget-copyright">
+            <a href="https://www.tradingview.com/symbols/NASDAQ-CRWV/" target="_blank" rel="noopener">
+              <span>CRWV chart</span>
+            </a> · TradingView
+          </div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {
+            "autosize": true,
+            "symbol": "NASDAQ:CRWV",
+            "interval": "5",
+            "timezone": "America/New_York",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "allow_symbol_change": true,
+            "calendar": false,
+            "details": false,
+            "hotlist": false,
+            "hide_side_toolbar": true,
+            "hide_top_toolbar": false,
+            "hide_legend": false,
+            "hide_volume": false,
+            "save_image": false,
+            "withdateranges": true,
+            "support_host": "https://www.tradingview.com"
+          }
+          </script>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <strong>NVDA</strong>
+        <a href="https://www.tradingview.com/symbols/NASDAQ-NVDA/" target="_blank" rel="noopener">Open full chart ↗</a>
+      </div>
+      <div class="chart">
+        <div class="tradingview-widget-container" style="height:100%;width:100%">
+          <div class="tradingview-widget-container__widget" style="height:calc(100% - 28px);width:100%"></div>
+          <div class="tradingview-widget-copyright">
+            <a href="https://www.tradingview.com/symbols/NASDAQ-NVDA/" target="_blank" rel="noopener">
+              <span>NVDA chart</span>
+            </a> · TradingView
+          </div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {
+            "autosize": true,
+            "symbol": "NASDAQ:NVDA",
+            "interval": "5",
+            "timezone": "America/New_York",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "allow_symbol_change": true,
+            "calendar": false,
+            "details": false,
+            "hotlist": false,
+            "hide_side_toolbar": true,
+            "hide_top_toolbar": false,
+            "hide_legend": false,
+            "hide_volume": false,
+            "save_image": false,
+            "withdateranges": true,
+            "support_host": "https://www.tradingview.com"
+          }
+          </script>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <strong>NBIS</strong>
+        <a href="https://www.tradingview.com/symbols/NASDAQ-NBIS/" target="_blank" rel="noopener">Open full chart ↗</a>
+      </div>
+      <div class="chart">
+        <div class="tradingview-widget-container" style="height:100%;width:100%">
+          <div class="tradingview-widget-container__widget" style="height:calc(100% - 28px);width:100%"></div>
+          <div class="tradingview-widget-copyright">
+            <a href="https://www.tradingview.com/symbols/NASDAQ-NBIS/" target="_blank" rel="noopener">
+              <span>NBIS chart</span>
+            </a> · TradingView
+          </div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {
+            "autosize": true,
+            "symbol": "NASDAQ:NBIS",
+            "interval": "5",
+            "timezone": "America/New_York",
+            "theme": "dark",
+            "style": "1",
+            "locale": "en",
+            "allow_symbol_change": true,
+            "calendar": false,
+            "details": false,
+            "hotlist": false,
+            "hide_side_toolbar": true,
+            "hide_top_toolbar": false,
+            "hide_legend": false,
+            "hide_volume": false,
+            "save_image": false,
+            "withdateranges": true,
+            "support_host": "https://www.tradingview.com"
+          }
+          </script>
+        </div>
+      </div>
+    </section>
+</main>
+</body>
+</html>
